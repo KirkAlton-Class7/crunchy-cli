@@ -1,0 +1,17 @@
+revision: 4332b1beef7007129578cc7e253c99c96b5f6e39
+total: 46
+root_landmarks:
+  - Cargo.toml
+  - LICENSE
+  - README.md
+file_groups:
+  - extension: .rs
+    count: 30
+    kind: Rust
+  - extension: .md
+    count: 3
+    kind: Markdown
+  - extension: .yml
+    count: 3
+    kind: YAML
+reproduce: git ls-tree -r --name-only <revision>
