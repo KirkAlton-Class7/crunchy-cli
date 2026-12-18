@@ -8,3 +8,6 @@
 # Nix
 /result
 /.direnv
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
